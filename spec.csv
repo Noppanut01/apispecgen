@@ -1,0 +1,7 @@
+Method,Path,Summary,Parameters,Request Body,Response,Status,Tags
+GET,/,Home page,,,,200,
+GET,/health,Health check endpoint,,,,200,
+GET,/users/{user_id},Get or delete a user by ID,"user_id (path, integer)",,,200,
+DELETE,/users/{user_id},Get or delete a user by ID,"user_id (path, integer)",,,200,
+POST,/users,Create a new user,,,,200,
+GET,/api/items/{item_id},Get item by ID,"item_id (path, integer)",,,200,
